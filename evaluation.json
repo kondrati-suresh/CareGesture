@@ -1,0 +1,211 @@
+{
+  "source": "Synthetic",
+  "participants": 8,
+  "heldCount": 2,
+  "training": 1440,
+  "testing": 480,
+  "results": [
+    {
+      "type": "Centroid",
+      "accuracy": 0.85625,
+      "macroF1": 0.9187426834485658,
+      "falseAlerts": 0,
+      "missed": 45,
+      "metrics": [
+        {
+          "pose": "Rest",
+          "precision": 1,
+          "recall": 0.7,
+          "f1": 0.8235294117647058
+        },
+        {
+          "pose": "Open palm",
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "pose": "Index",
+          "precision": 1,
+          "recall": 0.85,
+          "f1": 0.9189189189189189
+        },
+        {
+          "pose": "Two fingers",
+          "precision": 1,
+          "recall": 0.7875,
+          "f1": 0.881118881118881
+        },
+        {
+          "pose": "Three fingers",
+          "precision": 1,
+          "recall": 0.8,
+          "f1": 0.888888888888889
+        },
+        {
+          "pose": "Little finger",
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      ],
+      "matrix": [
+        [
+          56,
+          0,
+          0,
+          0,
+          0,
+          0,
+          24
+        ],
+        [
+          0,
+          80,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          68,
+          0,
+          0,
+          0,
+          12
+        ],
+        [
+          0,
+          0,
+          0,
+          63,
+          0,
+          0,
+          17
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          64,
+          0,
+          16
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          80,
+          0
+        ]
+      ]
+    },
+    {
+      "type": "KNN",
+      "accuracy": 0.9708333333333333,
+      "macroF1": 0.9836208421797594,
+      "falseAlerts": 0,
+      "missed": 4,
+      "metrics": [
+        {
+          "pose": "Rest",
+          "precision": 1,
+          "recall": 0.875,
+          "f1": 0.9333333333333333
+        },
+        {
+          "pose": "Open palm",
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "pose": "Index",
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        {
+          "pose": "Two fingers",
+          "precision": 1,
+          "recall": 0.9625,
+          "f1": 0.980891719745223
+        },
+        {
+          "pose": "Three fingers",
+          "precision": 0.9875,
+          "recall": 0.9875,
+          "f1": 0.9875
+        },
+        {
+          "pose": "Little finger",
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      ],
+      "matrix": [
+        [
+          70,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10
+        ],
+        [
+          0,
+          80,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          80,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          77,
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          79,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          80,
+          0
+        ]
+      ]
+    }
+  ]
+}

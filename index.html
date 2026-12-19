@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CareGesture</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1180px;padding:32px 4%;background:#f1f6f5;color:#123638;font:16px/1.5 system-ui}header,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}b{font-size:22px}small,label{display:block;color:#486567}h1{font-size:clamp(30px,4vw,48px);margin:28px 0 16px;letter-spacing:-.04em}h2{margin:0 0 14px}main{display:grid;grid-template-columns:1.1fr 1fr;gap:22px}section,details{background:white;border:1px solid #dae6e2;border-radius:20px;padding:24px}button,select,input{font:inherit;border:1px solid #bdcfcb;border-radius:12px;padding:10px;max-width:100%}button{background:#08685e;color:white;font-weight:600;cursor:pointer}button:hover{filter:brightness(.9)}#keys{display:grid;grid-template-columns:1fr 1fr;gap:12px}#keys button{padding:19px;text-align:left;background:#e4f5ef;color:#104f49;border:0;font-size:19px}#keys button:first-child{grid-column:span 2;background:#08685e;color:white}#keys button:first-child small{color:white}#keys button:last-child{background:#ffede5;color:#923f24}article{padding:16px 0;border-top:1px solid #dae6e2}#log{max-height:390px;overflow:auto}#count{background:#fff1cb;padding:5px 12px;border-radius:20px}details{margin-top:18px}summary{cursor:pointer;font-weight:bold}video{width:260px;transform:scaleX(-1);border-radius:12px}label{margin:10px 0} @media(max-width:780px){main{grid-template-columns:1fr}section{padding:15px}#keys button{padding:12px;font-size:16px}}
+</style>
+<header><b>✚ CareGesture</b><small>Communication demo only · Never use for emergencies or clinical decisions</small></header>
+<h1>What do you need?</h1>
+<main><section><div id="keys"></div><p class="row"><button id="camera">Start camera</button><span id="state" role="status">Camera off</span></p>
+<video hidden muted playsinline></video><small id="model"></small><small>Hold for 0.85 seconds. Hold a relaxed fist to repeat.</small></section>
+<section><div class="row"><h2>Caregiver inbox</h2><span id="count"></span></div><label><input type="checkbox" id="voice"> Read new requests aloud</label><div id="log" aria-live="polite"></div></section></main>
+<details><summary>Customize gestures</summary><p>Choose a request to swap its gesture with another.</p><div id="map"></div></details>
+<details><summary>Collect training samples</summary><p>Use anonymous codes only. Start the camera and hold the selected pose. Export before closing.</p>
+<label><input type="checkbox" id="consent"> Participant agreed to landmark feature collection</label>
+<input id="person" placeholder="Participant code"><input id="session" placeholder="Session code"><select id="pose"></select>
+<button id="capture">Save sample</button> <button id="export">Export CSV</button><p id="note" role="status"></p></details>
+<script type="module" src="app.mjs"></script></html>

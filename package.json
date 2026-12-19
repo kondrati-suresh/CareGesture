@@ -1,0 +1,16 @@
+{
+  "name": "caregesture",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.cjs",
+    "start": "node server.cjs",
+    "train": "node train.mjs"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "devDependencies": {
+    "playwright-core": "^1.66.1"
+  }
+}
