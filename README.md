@@ -2,7 +2,9 @@
 
 A single-screen communication prototype for someone who can gesture or tap but may find speaking difficult. A caregiver on the same device can see and acknowledge requests. **Never rely on this for emergencies, monitoring or clinical decisions.** No remote delivery. The included classifier uses synthetic features only.
 
-[Watch or download the manual workflow demo](demo.mp4) · [Detailed metrics](evaluation.json)
+[Watch or download the live gesture demo](demo.mp4) · [Detailed metrics](evaluation.json)
+
+The recording shows all five requests arriving in the caregiver inbox, spoken feedback, gesture settings and the sample collection form. The webcam preview is masked for privacy. This is a live demonstration of the synthetic model, not a participant evaluation.
 
 ## Run locally
 
@@ -74,4 +76,5 @@ Chrome automation checks manual requests, acknowledgement persistence and mappin
 |10–11|Intern records live demo and finalizes report|Live test notes|
 
 At each two-day review show the working increment, sample counts or metrics, blockers, feedback addressed and next targets. No mentor reviews or volunteer sessions are claimed.
+
 
