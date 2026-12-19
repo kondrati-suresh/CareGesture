@@ -6,7 +6,7 @@ A single-screen communication prototype for someone who can gesture or tap but m
 
 ## Run locally
 
-Install Node.js 22 or newer. From this folder run **npm start** and open http://127.0.0.1:4173 in current Chrome. No packages are needed for normal use. For browser tests install Chrome and run **npm ci** then **npm test**. Stop the server with Ctrl+C.
+Install Node.js 22 or newer. From this folder run **npm start** and open the URL printed in the terminal in Chrome. If port 4173 is busy, the server automatically selects a free port. No packages are needed for normal use. For browser tests install Chrome and run **npm ci** then **npm test**. Stop the server with Ctrl+C.
 
 Tap a need or start the camera and grant permission. Camera mode downloads MediaPipe Tasks Vision and its hand detector from jsDelivr and Google. Frames are processed in the browser. Optional speech uses the browser's speech service, which may be online. Keep identifiers out of this demo. History and mappings persist in local browser storage until you clear site data. Use one tab.
 
@@ -74,3 +74,4 @@ Chrome automation checks manual requests, acknowledgement persistence and mappin
 |10–11|Intern records live demo and finalizes report|Live test notes|
 
 At each two-day review show the working increment, sample counts or metrics, blockers, feedback addressed and next targets. No mentor reviews or volunteer sessions are claimed.
+
